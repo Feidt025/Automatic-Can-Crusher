@@ -5,4 +5,4 @@
 -Developed microcontroller code to manage motor direction and speed\
 
 
-![Can Crusher](Can Crusher.heif)
+![Can Crusher](Can Crusher.PNG)
