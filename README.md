@@ -5,4 +5,4 @@ Automatic-Can-Crusher
 • Fabricated the structure and gear reduction system using laser-cut gears.\
 • Developed microcontroller code to manage motor direction and speed.
 
-![Can Crusher](Can%20Crusher.PNG)
+![Can Crusher](Can%20Crusher.png)
