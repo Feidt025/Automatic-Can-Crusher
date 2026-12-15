@@ -13,11 +13,11 @@
 
 ## Project Files & Media
 * **Demo Video:** [Can Crusher Time Lapse](Can%20Crusher%20Time%20Lapse.mov)
-* **3D CAD Model:** [Can Housing - Flywheel Assembly (.stl)](Can%20Housing%20-%20Flywheel%20Assembly.stl) *(GitHub renders an interactive 3D viewer when clicked!)*
+* **3D CAD Model:** [Can Housing - Flywheel Assembly (.stl)](Can%20Housing%20-%20Flywheel%20Assembly.stl) 
 * **Laser-Cut Gear Files:** [DFX-1-laser.dxf](DFX-1-laser.dxf) | [DFX-2-laser.dxf](DFX-2-laser.dxf)
 * **Electrical Schematic:** [CanCrusherSchematic.kicad_sch](CanCrusherSchematic.kicad_sch)
 
 ## Firmware & Control Logic
 * **Source Code:** [CanCrusherCode.ino](CanCrusherCode.ino)
-* **Overview:** Controls motor direction, PWM speed, and cycle limits to crush the aluminum can and automatically return the platen to its home position.
+* **Overview:** Controls motor direction and speed in addition to LED watchdog behavior
 
